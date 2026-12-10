@@ -4,207 +4,219 @@
   "urls": [
     {
       "url": "/berita/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/berita/page/2/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/berita/page/3/",
-      "score": 85
+      "score": 90
+    },
+    {
+      "url": "/berita/page/4/",
+      "score": 83
+    },
+    {
+      "url": "/berita/page/5/",
+      "score": 83
     },
     {
       "url": "/berita/page/6/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/berita/page/7/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/category/all-new-odysey/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/berita/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/category/berita/page/2/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/category/berita/page/3/",
-      "score": 85
+      "score": 90
     },
     {
       "url": "/category/crv/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/daihatsu-ayla/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/daihatsu-grand-max/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/daihatsu-luxio/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/daihatsu-sirion/",
-      "score": 85
+      "score": 94
+    },
+    {
+      "url": "/category/daihatsu-terios/",
+      "score": 87
     },
     {
       "url": "/category/daihatsu-xenia/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/freed/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/honda-brio/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/honda-city/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/honda-civic/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/honda-hr-v/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/honda-jazz/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/honda-mobilio/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/new-acord/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-datsun/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-evalia/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-grand-livina/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-juke/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-march/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-serena/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-teana/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/nissan-x-trail/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-apv/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-celerio/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-ertiga/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-futura/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-grand-vitara/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-karimun-wagon-r/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-swift/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/suzuki-sx4-s-cross/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-agya/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-alphard/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-avanza/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-inova/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-kijang-kapsul/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-kijang-krista/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-kijang-rover/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-new-avanza-velos/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-rush/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-vios/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/toyota-yaris/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/",
-      "score": 91
+      "score": 94
     },
     {
       "url": "/jenis/",
@@ -220,11 +232,11 @@
     },
     {
       "url": "/kontak-kami/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/merk/diamond/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/merk/",
@@ -232,215 +244,215 @@
     },
     {
       "url": "/pasang-kaca/daihatsu-ayla/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/daihatsu-grand-max/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/daihatsu-luxio/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/daihatsu-sirion/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/daihatsu-terios/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/daihatsu-xenia/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-accord/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-brio/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-city/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-civic/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-crv/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-freed/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-hr-v/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-jazz/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-mobilio/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/honda-odyssey/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/kaca-mobil-toyota-avanza/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-datsun/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-evalia/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-grand-livina/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-juke/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-march/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-serena/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-teana/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/nissan-x-trail/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-apv/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-celerio/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-ertiga/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-futura/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-grand-vitara/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-karimun-wagon-r/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-swift/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/suzuki-sx4-s-cross/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-agya/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-alphard/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-innova/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-kijang-kapsul/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-kijang-krista/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-kijang-rover/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-new-avanza-velos/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-rush/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-vios/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang-kaca/toyota-yaris/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/belakang/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/depan/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/pintu-belakang/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/pintu-depan/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/quarter/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/pasang/samping/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/produk/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/tentang-kami/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/tipe/bakaran/",
@@ -448,7 +460,7 @@
     },
     {
       "url": "/tipe/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/tipe/oem/",
